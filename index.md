@@ -2,7 +2,7 @@
 # Y. Miles Zhang, PhD
 # Lecturer, Birkbeck, University of London
 
- Email: yuanmeng.zhang AT gmail DOT com<br>
+ Email: m.zhang AT bbk DOT ac DOT uk<br>
 [Bluesky](https://bsky.app/profile/ymilesz.bsky.social)<br>
 [ResearchGate](https://www.researchgate.net/profile/Yuanmeng_Zhang)<br>
 [GoogleScholar](https://scholar.google.com/citations?user=kUZTyoQAAAAJ&hl=en)<br>
