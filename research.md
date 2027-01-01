@@ -5,6 +5,9 @@ title: Research
 
 Research in our lab broadly focuses on the diversity and evolution of parasitic wasps and how they interact with their hosts. These organisms, though often tiny, are estimated to make up around 20% of terrestrial animal species and play important roles in many ecosystems, including the natural control of insect pests. Yet the evolutionary forces that drove their explosive diversification remain poorly understood. We combine phylogenomics, genome sequencing, population genetics, morphology and evolutionary ecology to address foundational questions about the origins and maintenance of Hymenoptera biodiversity, often with implications for conservation and biological control. Our work is strongly specimen-based, drawing on world-renowned natural history collections, local collections, and community science observations such as those on iNaturalist.
 
+![Collaboration Map](/assets/img/research/Collaboration.png)
+Past (blue) and current (yellow) collaboration map
+
 **Our projects address (and generally integrate across) three overarching questions:**
 
 ***What drives the diversification of parasitic wasps and their relatives?*** Parasitoid and gall-inducing wasps are among the most species-rich animal groups, yet much of their diversity is undescribed or hidden within cryptic species complexes. We reconstruct their evolutionary histories using Ultraconserved Elements and other genomic data, from family-level studies of Eurytomidae and Platygastridae to species-level studies of oak gall wasps and their parasitoids. We ask how often speciation is associated with shifts in host plant, host organ or habitat, and how lineages move into and out of plant feeding. Along the way we describe new species and build the classifications, keys and species hypotheses that make this diversity usable for others.

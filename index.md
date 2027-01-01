@@ -21,6 +21,8 @@ We see systematics as a foundation for understanding, appreciating, and safeguar
 
 We are committed to cultivating an open and supportive environment where everyone share knowledge, exchange ideas, and develop best research practices. Through this collaborative culture, we aim to inspire curiosity, encourage excellence, and enable everyone in the lab to contribute meaningfully to scientific discovery.
 
+## Joining the lab
+I would be happy to discuss potential projects with graduate students, hosting postdocs and/or research scientists. Feel free to reach out to me at m.zhang AT bbk DOT ac DOT uk
 
 ## Recent News
 
