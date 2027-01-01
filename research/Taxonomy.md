@@ -36,6 +36,8 @@ Magnacca KN, **Zhang YM**. 2026. New species of chalcidoid wasps associated with
 
 **Atkin-Zaldivar TCC**, **Zhang YM**, Hammer TA, Kresslein RL, Parslow BA, McClelland AR, Walker KL, Fagan-Jeffries EP. 2026. Think pink: _Tanaostigmodes_ _johnlasallei_ Atkin-Zaldivar & Zhang, sp. nov., a new species of _Tanaostigmodes_ (Chalcidoidea: Tanaostigmatidae) associated with pink galls on _Bossiae_ _sericea_ (Fabaceae). **Austral Entomology** [PDF](assets/pubs/Atkin-Zaldivar et al 2026 - Tanaostigmodes johnlassei.pdf) <br>
 
+Li Z, **Zhang YM**, Liu Z, Luo S, Chen H. First record of _Aximopsis_ _s.l._ (Hymenoptera: Eurytomidae) from China, with description of a new species parasitizing the larvae of the coastal pollinator _Ceratina_ _smaragdula_ (Hymenoptera: Apidae). **Biodiversity Data Journal**. [PDF](assets/pubs/Li et al 2026 - Aximopsis qiong.pdf) <br>
+
 **Zhang YM**, Gates MW, Hanson PE, Jansen-González S. 2022. Description of a Neotropical gall inducer on Araceae: _Arastichus_, gen. n. (Hymenoptera: Eulophidae) and two new species. **Journal of Hymenoptera Research**. [PDF](assets/pubs/Zhang et al 2022 - Arastichus.pdf) <br>
 
 **Zhang YM**, Gates MW, Silvestre R, Scarpa M. Description of _Kavayva_ gen. n. (Chalcidoidea, Eurytomidae) and two new species associated with _Guarea_ (Meliaceae), and a review of eurytomids associated with seeds. **Journal of Hymenoptera Research**. [PDF](assets/pubs/Zhang et al 2021 - Kavayva.pdf) <br>
