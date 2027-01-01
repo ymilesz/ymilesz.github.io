@@ -11,8 +11,6 @@ Interactions between plants and herbivorous insects rarely occur in isolation, a
 <div class="refs" markdown="1">
 Chen X, **Zhang YM** (equal contribution as 1st author), Kuang J, Wang Y, Li J, Hu W, Yang S, Wang W, Lyv H, Li T, Stone GN, Mao K. 2026. Olfactory-mediated host tracking and rapid local adaptation in a seed-feeding wasp. **Preprint** [PDF](https://doi.org/10.64898/2026.10.01.755887) <br>
 
-Weinrich CL, Bubeníková K, Sheikh SI, Steffensen MJ, Ward AKG, **Zhang YM**, Forbes AA. 2026. Unsupervised machine learning for species discovery in _Eurytoma_ and _Phylloxeroxenus_ (Hymenoptera: Eurytomidae) parasitoids of oak gall wasps. **Insect Systematics and Diversity**. [PDF](assets/pubs/Weinrich et al 2026 - UML Eurytomidae.pdf) <br>
-
 Sinclair FH, Tang CT, Bailey RA, Csóka GL, Melika G, Nicholls JA, Nieves-Aldrey J-L, Reiss A, **Zhang YM**, Phillimore A, Schönrogge K, Stone GN. 2025. Quantifying phylogenetic and nonphylogenetic patterns in the richness, frequency, and identity of links in a herbivore-parasitoid interaction network. **The American Naturalist**. [PDF](assets/pubs/Sinclair et al 2025 - Hungary Tricomm.pdf) <br>
 
 Ward AKG, **Zhang YM**, Brown GE, Hippee AC, Prior KM, Rollins S, Sierra N, Sheikh SI, Tribull CM, Forbes AA. 2024. Speciation in kleptoparasites of oak gall wasps often correlates with shifts into new tree habitats, tree organs, and gall morphospace. **Evolution**. [PDF](assets/pubs/Ward et al 2024 - Inquilines.pdf) <br>

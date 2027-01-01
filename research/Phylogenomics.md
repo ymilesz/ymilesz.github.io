@@ -19,7 +19,9 @@ Castillejos-Lemus DE, Nieves-Aldrey JL, **Zhang YM**, Nicholls JA, Medianero E, 
 
 Qing X, **Zhang YM** (equal contribution as 1st author), Sun S, Ahmed M, Lo W-S, Bert W, Holovachov O, Li H. 2025. Phylogenomic insights into the evolution and origin of Nematoda. **Systematic Biology**. [PDF](assets/pubs/Qing et al 2025 - Nematoda Phylogeny.pdf) <br>
 
-Williams JL, **Zhang YM**, LaPolla JS, Schultz TR, Lucky A. Molecular delimitation of morphologically cryptic species in globetrotting _Nylanderia_ (Hymenoptera: Formicidae) species complexes. **Insect Systematics and Diversity**. [PDF](assets/pubs/Williams et al 2022 - Nylanderia species complexes.pdf) <br>
+Williams JL, **Zhang YM**, LaPolla JS, Schultz TR, Lucky A. 2022. Molecular delimitation of morphologically cryptic species in globetrotting _Nylanderia_ (Hymenoptera: Formicidae) species complexes. **Insect Systematics and Diversity**. [PDF](assets/pubs/Williams et al 2022 - Nylanderia species complexes.pdf) <br>
+
+**Zhang YM**, Buffington ML, Looney C, László Z, Shorthouse JD, Ide T, Lucky A. 2020. UCE data reveal multiple origins of rose gallers in North America: Global phylogeny of _Diplolepis_ Geoffroy (Hymenoptera: Cynipidae). **Molecular Phylogenetics & Evolution**. [PDF](assets/pubs/Zhang et al 2020 - Diplolepis UCE.pdf) <br> 
 
 Williams JL, **Zhang YM**, Lloyd MW, LaPolla JS, Schultz TR, Lucky A. 2020. Global domination by crazy ants: Phylogenomics reveals biogeographic history and invasive species relationships in the genus _Nylanderia_ (Hymenoptera, Formicidae). **Systematic Entomology**. [PDF](assets/pubs/Williams et al 2020 - Nylanderia UCE.pdf) <br>
 
