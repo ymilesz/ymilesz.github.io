@@ -23,10 +23,12 @@ We are committed to cultivating an open and supportive environment where everyon
 
 
 ## Recent News
-     {% for post in site.posts limit:5 %}
-    {{ post.title }}
 
-    {{ post.date | date: "%B %-d, %Y" }}
-    {% endfor %} 
+<ul class="post-list">
+{% for post in site.posts limit:5 %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+  <p class="entry-meta">{{ post.date | date: "%B %-d, %Y" }}</p></li>
+{% endfor %}
+</ul>
 
-All news
+[All news](/news/)

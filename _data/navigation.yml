@@ -1,10 +1,23 @@
 - title: Home
   url: /
+
 - title: Research
   url: /research/
+  children:
+    - title: Taxonomy and systematics
+      url: /research/Taxonomy/
+    - title: Plant-herbivore-natural enemies - Tritrophic interactions
+      url: /research/Tritrophic-interactions/
+    - title: Hymenoptera Phylogenomics (and beyond)
+      url: /research/Phylogenomics/
+    - title: Hymenoptera comparative genomics
+      url: /research/Comparative-genomics/
+
 - title: People
   url: /people/
+
 - title: Publications
   url: /publications/
+
 - title: News
   url: /news/
