@@ -6,8 +6,11 @@
 ## Lab Mission
 
 We investigate three fundamental questions: 
+
 *Why are there so many species of small wasps?* 
+
 *What genetic and morphological traits define and distinguish them?* 
+
 *How do they manipulate their hosts?*
 
 Grounded in systematics and specimen-based natural history, our research spans multiple levels of biological organization, from species and evolutionary lineages to communities and genomes. We combine scientific inquiry with mentorship and training at every career stage, fostering scientific curiosity, critical thinking, and a lasting appreciation for nature.
