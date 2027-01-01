@@ -10,6 +10,7 @@ Hymenoptera display a remarkable range of lifestyles, from plant feeding and par
 ## Selected publications
 <div class="refs" markdown="1">
 **Zhang YM**, Merondun J, Corpuz RL, Kauwe AN, Geib SM, Sim SB. 2026. Chromosome-level genome assembly of the Erythrina Gall Wasp, _Quadrastichus erythrinae_ (Hymenoptera: Eulophidae). **G3 Genes Genomes Genetics**. [PDF](assets/pubs/Zhang et al 2026 - Quadrastichus erythrinae.pdf) <br>
+
 **Zhang YM**, Kranz AJ, Corpuz RL, Mukhopadhyay S, Martinson EO, Sergeant M, Hood GR, Geib SM, Sim SB. 2026. The chromosome level genome of the Blueberry Stem Gall Wasp, _Hemadas_ _nubilipennis_ (Hymenoptera: Ormyridae) on lowbush blueberry (_Vaccinium_ _angustifolium_) reveals repeat-driven expansion. **Preprint** [PDF](https://doi.org/10.64898/2026.09.21.753281) <br>
 </div>
 
