@@ -4,12 +4,12 @@ description: Insect systematics research at Birkbeck, University of London
 
 # Banner image under the site title (1000 x 288 px works best).
 # A page can use a different one with  header_image: /assets/img/....jpg  in its front matter.
-header_image: /assets/img/header.jpg
+header_image: /assets/img/header.png
 url: "https://ymilesz.github.io/"
 baseurl: ""
 
 # Shown in the footer
-footer: '<a href="https://www.bbk.ac.uk/school/natural-sciences/our-staff" target="_blank" rel="noopener noreferrer">Birbeck School of Natural Sciences</a> · Lisle, Illinois'
+footer: '<a href="https://www.bbk.ac.uk/school/natural-sciences/our-staff" target="_blank" rel="noopener noreferrer">Birbeck School of Natural Sciences</a>'
 
 markdown: kramdown
 permalink: /news/:year/:month/:day/:title/

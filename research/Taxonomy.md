@@ -10,7 +10,7 @@ Parasitoid wasps are among the most diverse and ecologically influential animals
 ## Selected publications
 <div class="refs" markdown="1">
 
-# Cynipoidea <br>
+## Cynipoidea 
 Zaldívar-Riverón A, Fernández-Flores SR, Castañeda-Osorio R, Solis-de la Rosa J, Egan SP, Salinas-Ramos VB, **Zhang YM**. 2026. Integrative systematics of a new species of the gall wasp genus _Belonocnema_ Mayr (Cynipidae: Cynipini) on the Mesoamerican live oak _Quercus oleoides_ (Fagaceae) and its associated hymenopteran community. **Journal of Hymenoptera Research**. [PDF](assets/pubs/Zaldivar-Riveron et al 2026 - Belonocnema mesoamericana.pdf) <br>
 
 Castillejos-Lemus DE, Oyama K, **Zhang YM**, Valencia S, Nieves-Aldrey JL. 2026. Five new _Amphibolips_ Reinhard, 1865 (Hymenoptera, Cynipidae) species from western and southern Mexico, expanding the diversity of oak gall wasps and revealing the largest oak apple gall in the Americas. **Zootaxa**. [PDF](assets/pubs/Castillejos-Lemus et al 2026 - Mexican Amphibolips.pdf) <br>
@@ -31,7 +31,7 @@ Brandão-Dias PFP, **Zhang YM**, Pirro S, Vinson CC, Weinersmith KL, Ward AKG, F
 
 **Zhang YM**, László Z, Looney C, Dénes A-L, Hanner RH, Shorthouse JD. 2019. DNA barcodes reveal inconsistent species boundaries in _Diplolepis_ rose gall wasps and their _Periclistus_ inquilines (Hymenoptera: Cynipidae). **The Canadian Entomologist**. [PDF](assets/pubs/Zhang et al 2019 - Diplolepis barcoding.pdf) <br>
 
-# Chalcidoidea <br>
+## Chalcidoidea 
 Magnacca KN, **Zhang YM**. 2026. New species of chalcidoid wasps associated with stem galls of _Ficus_ _microcarpa_ in Hawaiʻi. **Proceedings of the Hawaiian Entomological Society**. [PDF](assets/pubs/Magnacca & Zhang 2026 - Josephiella.pdf) <br>
 
 **Atkin-Zaldivar TCC**, **Zhang YM**, Hammer TA, Kresslein RL, Parslow BA, McClelland AR, Walker KL, Fagan-Jeffries EP. 2026. Think pink: _Tanaostigmodes_ _johnlasallei_ Atkin-Zaldivar & Zhang, sp. nov., a new species of _Tanaostigmodes_ (Chalcidoidea: Tanaostigmatidae) associated with pink galls on _Bossiae_ _sericea_ (Fabaceae). **Austral Entomology** [PDF](assets/pubs/Atkin-Zaldivar et al 2026 - Tanaostigmodes johnlassei.pdf) <br>
@@ -48,7 +48,7 @@ Huber JT, Bennett AMR, Gibson GAP, **Zhang YM**, Darling DC. Checklist of Chalci
 
 **Zhang YM**, Gates MW, Shorthouse JD. 2014. Testing species limits of Eurytomidae (Hymenoptera) associated with galls induced by _Diplolepis_ (Hymenoptera: Cynipidae) in Canada using an integrative approach. **The Canadian Entomologist**. [PDF](assets/pubs/Zhang et al 2014 - Eurytomid Diplolepis Barcode.pdf) <br>
 
-# Other Hymenoptera <br>
+## Other Hymenoptera
 Stigenberg J, **Zhang YM**. 2020. New findings of the subfamily Euphorinae (Hymenoptera: Braconidae) from Papua New Guinea, with descriptions, illustrations, and molecular data. In: **Insects of Mount Wilhelm, Papua New Guinea Volume II**. [PDF](assets/pubs/Stigenberg & Zhang 2020 - PNG Euphorinae.pdf) <br>
 
 Hogan JM, Bass AIH, **Zhang YM**, Sharanowski BJ. 2019. Integrating multiple sources of biodiversity information suggests range expansion of a rare species of Hymenoptera (Vanhorniidae). **Biodiversity Data Journal**. [PDF](assets/pubs/Hogan et al 2019 - Vanhornia.pdf) <br>

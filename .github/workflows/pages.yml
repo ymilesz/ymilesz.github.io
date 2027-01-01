@@ -1,6 +1,3 @@
-# Built by Claude (Claude Code, claude-opus-5-5) in an interactive session with Andrew Hipp, 2026-12-14.
-# Builds the site with Jekyll and publishes it to GitHub Pages
-# every time something is pushed to main.
 name: Publish site
 
 on:
