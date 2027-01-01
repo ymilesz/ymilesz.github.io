@@ -4,7 +4,7 @@ description: Insect systematics research at Birkbeck, University of London
 
 # Banner image under the site title (1000 x 288 px works best).
 # A page can use a different one with  header_image: /assets/img/....jpg  in its front matter.
-header_image: /assets/img/header.png
+header_image: /assets/img/header.jpg
 url: "https://ymilesz.github.io/"
 baseurl: ""
 

@@ -25,7 +25,7 @@ Sheikh SI, Ward AKG, **Zhang YM**, Davis CK, Zhang L, Egan SP, Forbes AA. 2022. 
 
 Ward AKG, Bagley RK, Egan SP, Hood GR, Ott JR, Prior KM, Sheikh SI, Weinersmith KL, Zhang L, **Zhang YM**, Forbes AA. 2022. Speciation in Nearctic oak gall wasps is frequently correlated with changes in host plant, host organ, or both. **Evolution**. [PDF](assets/pubs/Ward et al 2022 - Cynipini.pdf) <br>
 
-Ward AKG, Busbee, RW, Chen RA, Davis CK, Driscoe AL, Egan SP, Goldberg BAR, Hood GR, Jones D, Kranz AJ, Meadley-Dunphy SA, Milks AK, Ott JR, Prior KM, Sheikh SI, Shzu S, Weinersmith KL, Zhang L, **Zhang YM**, Forbes AA. 2022. The arthropod associates of 155 North American cynipid oak galls. **Zoological Studies**. [PDF](https://zoolstud.sinica.edu.tw/Journals/61/61-57.pdf) <br>
+Ward AKG, Busbee, RW, Chen RA, Davis CK, Driscoe AL, Egan SP, Goldberg BAR, Hood GR, Jones D, Kranz AJ, Meadley-Dunphy SA, Milks AK, Ott JR, Prior KM, Sheikh SI, Shzu S, Weinersmith KL, Zhang L, **Zhang YM**, Forbes AA. 2022. The arthropod associates of 155 North American cynipid oak galls. **Zoological Studies**. [PDF](assets/pubs/Ward et al 2022 - North American Oak Gall Associates.pdf) <br>
 
 Weinersmith KL, Forbes AA, Ward AKG, Brandão-Dias PFP, **Zhang YM**, Egan SP. 2020. Arthropod community associated with the asexual generation of _Bassettia_ _pallida_ Ashmead (Hymenoptera: Cynipidae). **Annals of the Entomological Society of America**. [PDF](assets/pubs/Wienersmith et al 2020 - Bassettia pallida community.pdf) <br>
 
