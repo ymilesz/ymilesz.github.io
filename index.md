@@ -15,6 +15,15 @@ We investigate three fundamental questions:
 
 Grounded in systematics and specimen-based natural history, our research spans multiple levels of biological organization, from species and evolutionary lineages to communities and genomes. We combine scientific inquiry with mentorship and training at every career stage, fostering scientific curiosity, critical thinking, and a lasting appreciation for nature.
 
+<div class="video-container">
+  <iframe
+    src="https://www.youtube.com/embed/xqaX2yi0VF8"
+    title="Zhang Systematics Lab"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
 
 ## Lab Vision
 
