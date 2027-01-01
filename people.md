@@ -10,11 +10,7 @@ title: People
 <div markdown="1">
 ### Yuanmeng Miles Zhang
 Lecturer, Birkbeck, University of London 
-Institute of Structural and Molecular Biology, 
-School of Natural Sciences, Birkbeck, 
-University of London, Malet Street, 
-Torrington Square, Bloomsbury, London, 
-WC1E 7JL, United Kingdom.
+Malet Street, London, WC1E 7JL, United Kingdom.
 
 [Email](mailto:m.zhang@bbk.ac.uk) · [CV](/assets/docs/cv/Zhang_CV_Dec2026.pdf) · [Google Scholar](https://scholar.google.com/citations?user=kUZTyoQAAAAJ&hl=en) · [Bluesky](https://bsky.app/profile/ymilesz.bsky.social) · [iNaturalist](https://www.inaturalist.org/people/mileszhang)
 

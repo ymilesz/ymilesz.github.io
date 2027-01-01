@@ -1,6 +1,6 @@
 ---
 permalink: /research/Tritrophic-interactions/
-title: Plant-herbivore-natural enemies - Tritrophic interactions
+title: Plants-herbivores-natural enemies - Tritrophic interactions
 order: 2
 ---
 
