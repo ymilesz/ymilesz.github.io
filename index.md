@@ -1,12 +1,11 @@
 ---
-
 ## Welcome to the Zhang Systematics Lab at Birkbeck, University of London.
 
 ## Lab Mission
 We investigate three fundamental questions:<br> 
 *Why are there so many species of wasps?* <br>
 *What genetic and morphological traits define and distinguish them?*<br> 
-*How do they interact and manipulate their hosts?*<br>
+*How do they interact with and manipulate their hosts?*<br>
 
 Grounded in systematics and specimen-based natural history, our interdisciplinary spans across multiple study systems with a main focus on gall-inducing Hymenoptera. We combine scientific inquiry with mentorship and training at every career stage, fostering scientific curiosity, critical thinking, and a lasting appreciation for nature.
 
