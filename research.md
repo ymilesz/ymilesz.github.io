@@ -27,4 +27,3 @@ Files with "order: 1", "order: 2", ... in their front matter come first; the res
 - [{{ p.title }}]({{ p.url | relative_url }})
 {%- endfor %}
 
-R code from our earlier publications is on the [Data & Code](/data-and-code/) page.
