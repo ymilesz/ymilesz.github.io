@@ -88,5 +88,4 @@ title: Publications
 1. Gates MW, Delvare G, **Zhang YM**. Eurytomidae. In: **Chalcidoidea of the World**. [PDF](assets/pubs/Gates et al 2025 - Eurytomidae.pdf) <br>
 2. Stigenberg J, **Zhang YM**. New findings of the subfamily Euphorinae (Hymenoptera: Braconidae) from Papua New Guinea, with descriptions, illustrations, and molecular data. In: **Insects of Mount Wilhelm, Papua New Guinea Volume II**. [PDF](assets/pubs/Stigenberg & Zhang 2020 - PNG Euphorinae.pdf) <br>
 3. Sharanowski BJ, **Zhang YM**, Wanigasekara RWMUM. Annotated checklist of Braconidae (Hymenoptera) in the Canadian Prairies ecozone. In: **Arthropods of Canadian Grasslands. Volume 4: Biodiversity and Systematics, Part 2.**. [PDF](assets/pubs/Sharanowski et al 2014 - Braconid checklist.pdf) <br>
-
 </details>
